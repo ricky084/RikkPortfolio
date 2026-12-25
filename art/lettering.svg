@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="650" height="302" viewBox="0 0 650 302">
+<title>Ricky Palkurtiwar</title>
+<defs>
+<path id="name" fill-rule="evenodd" d="
+M0 3H74Q135 3 135 53V62Q135 95 106 104L141 181H80L55 114H53V181H0Z M53 42V80H64Q81 80 81 64V57Q81 42 65 42Z
+M147 3H202V181H147Z
+M346 74H292V59Q292 42 279 42Q265 42 265 59V126Q265 143 279 143Q293 143 293 126V108H346V125Q346 184 279 184Q210 184 210 122V62Q210 0 279 0Q346 0 346 59Z
+M354 3H407V72L434 3H486L453 85L496 181H436L407 108V181H354Z
+M496 3H553L571 66L589 3H645L597 117V181H542V117Z"/>
+<path id="r" fill-rule="evenodd" d="M0 0H28Q53 0 53 23V31Q53 46 42 51L56 91H32L21.5 56V91H0Z M21.5 17V40H25Q31 40 31 33V24Q31 17 25 17Z"/>
+<path id="a" fill-rule="evenodd" d="M0 91L13 0H44L57 91H35L34 76H22L21 91Z M23.5 59H32.5L28 18Z"/>
+</defs>
+<g transform="translate(1 2)" fill="#13130f">
+<use xlink:href="#name" transform="translate(0 10)"/>
+<use xlink:href="#name" transform="translate(0 7)" stroke="#13130f" stroke-width="1"/>
+<use xlink:href="#name" stroke="#fff6df" stroke-width="5" paint-order="stroke" fill="#f35010" transform="translate(3)"/>
+</g>
+<g transform="translate(1 207) scale(1.067 1.01)" fill="#14140f" fill-rule="evenodd">
+<path d="M0 0H28Q53 0 53 23V36Q53 59 30 59H22V91H0ZM22 17V42H25Q31 42 31 35V24Q31 17 25 17Z"/>
+<use xlink:href="#a" x="52"/>
+<path d="M112 0H134V72H155V91H112Z M159 0H181V35L193 0H216L199 42L217 91H193L181 53V91H159Z
+M219 0H241V67Q241 74 246 74Q251 74 251 67V0H273V68Q273 92 246 92Q219 92 219 68Z"/>
+<use xlink:href="#r" x="278"/>
+<path d="M335 0H383V19H370V91H348V19H335Z M387 0H409V91H387Z
+M412 0H433L437 55L443 0H460L465 55L470 0H490L479 91H456L451 45L446 91H423Z"/>
+<use xlink:href="#a" x="489"/>
+<use xlink:href="#r" x="550"/>
+</g></svg>

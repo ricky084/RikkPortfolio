@@ -1,0 +1,34 @@
+<svg viewBox="0 0 440 280" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+ <pattern id="ink" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><rect width="1.7" height="6" fill="#161829"/></pattern>
+ <pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#171b2d"/><circle cx="1" cy="1" r=".85" fill="#fff6db"/></pattern>
+ <pattern id="lines" width="4" height="6" patternUnits="userSpaceOnUse"><path d="M1 0V6" stroke="#171b2d" stroke-width="1.5"/></pattern>
+ <path id="petal" d="M0-3C-16-35 16-35 0-3Z" stroke="#a32c10" stroke-width=".95" fill="#ec3c1d"/>
+ <g id="flower"><use xlink:href="#petal"/><use xlink:href="#petal" transform="rotate(45)"/><use xlink:href="#petal" transform="rotate(90)"/><use xlink:href="#petal" transform="rotate(135)"/><use xlink:href="#petal" transform="rotate(180)"/><use xlink:href="#petal" transform="rotate(225)"/><use xlink:href="#petal" transform="rotate(270)"/><use xlink:href="#petal" transform="rotate(315)"/><circle r="11" fill="#ffbc12"/><circle r="7" fill="#171b2d"/><circle r="5" stroke="#ffde68" stroke-width="1.5" stroke-dasharray="1 2" fill="none"/></g>
+ <g id="branch" fill="#18399a"><path d="M90 198Q48 165 52 117Q73 132 70 170Q87 129 121 125Q108 157 80 175M80 182Q28 191 15 157Q54 152 80 182M91 201Q37 211 12 194Q61 183 91 201M132 213Q62 252 30 225Q55 202 132 213M51 144Q26 140 18 105Q53 115 51 144M68 130Q65 107 84 96Q87 120 68 130"/><path d="M130 227Q68 197 42 132" fill="none" stroke="#18399a" stroke-width="4"/><use xlink:href="#flower" transform="translate(36 89) rotate(22) scale(1.3)"/><use xlink:href="#flower" transform="translate(24 203) scale(.72)"/></g>
+</defs>
+<circle cx="217" cy="135" r="125" fill="#ffbd1c"/><circle cx="217" cy="135" r="115" stroke="#fff0b1" stroke-width="6" stroke-dasharray="2 5" fill="none"/>
+<use xlink:href="#branch"/><use xlink:href="#branch" transform="translate(440 0)scale(-1 1)"/>
+<g stroke="#171b2d" stroke-linejoin="round" fill="#fff6d9" stroke-width="3" transform="rotate(-7 220 150)">
+<path d="M64 95l21-11h270l16 9-3 129-6 10H72l-8-13Z" fill="url(#ink)"/><rect x="64" y="94" width="305" height="132" rx="10"/>
+<path d="M71 99h289M66 215h298M72 221h289M74 103h70M288 103h71" stroke-width="1.3"/>
+<rect x="74" y="78" width="44" height="15" rx="3" fill="url(#lines)"/><path d="M126 92V76H152V92M127 77l7-7h12l6 7Z"/>
+<rect x="294" y="74" width="60" height="18" rx="3" fill="url(#lines)"/><path d="M302 73v-6h43v6M182 58v-9h66v9ZM147 104l31-47h76l30 47" />
+<path d="M160 102l24-38h66l21 38ZM165 94H76M270 94H365" fill="url(#ink)"/>
+<rect x="188" y="71" width="57" height="23" rx="3" fill="#171b2d"/><path stroke="#fff1da" stroke-width="2" d="M198 77h38M198 83h30M205 89h31"/>
+<path d="M64 127H369V210H64Z" fill="url(#grain)"/>
+<path d="M67 124h300M74 209v-76M82 209v-76M356 209v-76" stroke-width="1"/>
+<circle cx="107" cy="111" r="9" fill="#ed3a1c"/><circle cx="107" cy="111" r="3"/>
+<rect x="309" y="106" width="33" height="14" rx="3" fill="#171b2d"/><rect x="312" y="109" width="14" height="7" stroke="none"/>
+<path d="M371 116h7v15h-7m-309-15h-7v15h7" fill="#171b2d"/>
+<circle cx="138" cy="144" r="12"/><circle cx="138" cy="144" r="7" fill="url(#ink)"/>
+<g transform="translate(218 165)">
+ <circle r="79" fill="url(#lines)"/><circle r="74" fill="#171b2d"/><circle r="69" stroke="#fff6d9" stroke-width="4" stroke-dasharray="1.5 3" fill="none"/>
+ <circle r="62" stroke-width="4"/><circle r="56" fill="url(#ink)"/><circle r="47"/><circle r="44" fill="#17399e"/>
+ <path d="M-42 0Q0-49 42 0Q0 49-42 0Z"/><circle r="21" fill="#171b2d"/><circle r="7" cx="7" cy="-6" stroke="none"/>
+ <path d="M-10-33q16-5 27 4M-15 31q10 5 18 3" stroke="#fff6d9" fill="none"/>
+</g></g>
+<use xlink:href="#flower" transform="translate(359 214) rotate(12) scale(1.52)"/>
+<use xlink:href="#flower" transform="translate(78 233) scale(1.14)"/>
+<g fill="#18399a"><path d="M99 10l4 18 15 5-15 5-4 17-4-17-15-5 15-5ZM366 18l3 13 11 3-11 4-3 13-4-13-12-4 12-3Z"/></g>
+</svg>
