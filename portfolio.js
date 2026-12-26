@@ -7,7 +7,12 @@ const projects = [
    concept:'Orange and turquoise lettering with a floppy-eared dog forming the A in Pawsome.',
    credit:'Papa Pawsome',source:'https://www.papapawsome.com/cdn/shop/files/logo.png?height=628&pad_color=fff&v=1658409270&width=1200'
   },
-  note:'I moved the dog from the blue badge into the name itself. Look closely at the A in Pawsome and you’ll spot a nose and two floppy ears. They turn up on the food bowls, the lead and even the matching sweatshirts.',
+  brief:[
+    "Papa Pawsome is a pet care brand for dog owners. My brief was to make the identity feel as warm and playful as the relationship between a dog and its owner.",
+    "The detailed retriever illustration crowded the badge, especially at small sizes. The plain lettering and muted palette did little to convey the warmth and playfulness of the brand.",
+    "Simplify the logo so shoppers can recognise a pet care brand at a glance and pick out Papa Pawsome among competing products.",
+    "After researching the brand and its audience, I chose rounded letterforms and warm orange for playfulness, with turquoise to suggest trust. I drew the A in Pawsome as a floppy-eared puppy, making the mascot part of the name."
+  ],
   media:[
    ['paws-bowls','Two cream food bowls with the orange and turquoise Papa Pawsome mark.',true],
    ['paws-study','How the lettering, colours and dog’s face come together in the logo.',true],
@@ -19,7 +24,12 @@ const projects = [
  },
  {
   id:'jio',name:'JioSpaceFiber',type:'Design',format:'Campaign concept',thumbs:true,
-  note:'“Bhai, UPI chalega?” An astronaut stops for chai and asks the question you hear at every tapri. For the billboard, I took the same joke all the way to the moon.',
+  brief:[
+    "JioSpaceFiber is a satellite broadband service. My campaign had to show people in remote areas how far the connection could reach and how easy it could be to use.",
+    "Network coverage is an abstract promise. and  A billboard has only a few seconds to make that promise feel relevant.",
+    "Show how satellite broadband can make everyday tasks easier in high-altitude communities where mobile towers are scarce or difficult to install.",
+    "I started with two familiar frustrations, a class that freezes mid-lesson and a UPI payment that fails. For the billboard, I took the payment joke to the moon. An astronaut buying chai makes the idea of distance instantly clear."
+  ],
   media:[
    ['jio-mountains','A JioSpaceFiber billboard mockup against a snow-capped mountain range.',true],
    ['jio-moon','The outdoor artwork shows an astronaut using a laptop on the moon.',true],
@@ -80,7 +90,12 @@ const projects = [
  },
  {
   id:'attention',name:'Think Before You Share',type:'Design',format:'Poster series',print:true,tone:'#f1adba',pair:true,thumbs:true,
-  note:'Who’s pulling the strings when a rumour spreads? I drew a puppet inside a newspaper and a hand scrubbing a brain against a phone. Both posters ask readers to pause before forwarding a story.',
+  brief:[
+    "This public awareness series addresses people who encounter misleading news on social media and messaging apps.",
+    "A convincing headline can influence what we believe before we stop to question its source. Sharing it gives that influence a wider audience.",
+    "Interrupt two moments in that cycle, belief and the decision to forward a story.",
+    "I used two visual metaphors for manipulation. In one poster, a puppet inside a newspaper shows how people in power can pull the strings. In the other, a hand scrubs a brain against a smartphone, turning “brainwashing” into a literal image."
+  ],
   media:[
    ['news','A puppet hangs by strings on the front page of a newspaper.'],
    ['brain','A hand washes a brain against the edge of a phone.'],
@@ -99,7 +114,12 @@ const projects = [
  },
  {
   id:'rikk',name:'RIKK Studio',type:'Design',format:'Personal studio branding',print:true,tone:'#b4b4ec',thumbs:true,
-  note:'RIKK Studio is my own creative studio. I drew the two Ks as mirror images, leaving a small diamond between them. On my visiting card, I repeated the letters as a pattern and reversed the colours on the back.',
+  brief:[
+    "RIKK is the identity I designed for the independent studio I plan to launch. It brings my work in film, motion and graphic design under one name.",
+    "I wanted the studio to carry my personality while leaving room for the brand to grow beyond creative services.",
+    "Create a core wordmark that can pair with different descriptors, from RIKK Studio to a future RIKK Clothing line.",
+    "I adapted my name, Ricky, into RIKK. The mirrored Ks form a diamond in the negative space, a symbol of the reliability I want clients to associate with the studio. Heavy lettering and a vivid yellow and violet palette express my bolder side."
+  ],
   media:[
    ['rikk-card','Acid-yellow RIKK Studio lettering over a violet pattern on the front of the card.',true],
    ['rikk-details','The yellow reverse with a small violet wordmark, contact details and QR code.',true]
@@ -141,7 +161,12 @@ const projects = [
  },
  {
   id:'dashavatar',name:'Dashavatar',type:'Design',format:'Lapel pin concepts',pins:true,
-  note:'How much of a character can fit on a lapel? For these four film souvenirs, I sketched a single symbol for each character and tested how it would read against a dark waistcoat.',
+  brief:[
+    "The brief was to create a souvenir for guests attending a proposed ₹100 crore celebration for the Marathi film Dashavatar.",
+    "I needed a gift that every guest could wear at the ceremony and keep afterwards. A lapel pin gave me a small, shared format with room for individual characters.",
+    "Design four pins that guests could recognise as a set, each with a distinct link to the film.",
+    "I researched the film and its characters, then sketched an emblem for each pin. Matsya’s fish and Hanuman’s mace gave me distinct silhouettes, while gold accents tied the series together."
+  ],
   media:[
    ['matsya','Blue and gold Matsya fish pin on a dark waistcoat.',false,'Matsya'],
    ['matsya-study','Sketch of the fish and the position of its pin.'],
@@ -161,7 +186,12 @@ const projects = [
    concept:'A soft green P shaped like a water drop above a rounded lowercase wordmark.',
    credit:'Pexpo catalogue, 2025, page 16',source:'https://paperparrot.in/wp-content/uploads/2025/11/Pexpo-Catalog-2025-blank.pdf#page=16'
   },
-  note:'I kept Pexpo’s lowercase lettering and gave the brand a symbol that could stand alone on a bottle. A drop of water gave me the curve of the P. I carried that curve onto the box in softer shades of green.',
+  brief:[
+    "Pexpo makes reusable drinkware. My redesign aimed to connect the brand name more directly with the bottles people carry every day.",
+    "The original lowercase wordmark identified the brand, but its letterforms gave little indication of the product category.",
+    "Create a compact symbol that suggests water and can stand alone on a bottle.",
+    "I shaped a P around the curve of a water droplet and paired it with a lowercase wordmark. A muted green palette carries the identity from the bottle to its packaging."
+  ],
   media:[
    ['bottle','A pale green Pexpo bottle beside its box and in use by a window.',true],
    ['pexpo','The identity board with the P mark, typography, colours, pattern and packaging.',true]
@@ -179,7 +209,12 @@ const projects = [
  },
  {
   id:'covers',name:'Boxing News & Future Tech',type:'Design',format:'Magazine covers',print:true,pair:true,tone:'#9dc5d9',thumbs:true,
-  note:'I wanted the Boxing News masthead to feel as heavy as a punch. For Future Tech, I leaned the type forward and gave the illustration room to glow. The two covers are studies in how lettering sets the pace.',
+  brief:[
+    "This editorial design study pairs two magazine covers, one for boxing fans and one for readers interested in emerging technology.",
+    "Both covers need a clear reading order, yet the subject of each calls for a different visual rhythm.",
+    "Use the masthead, lead image and cover lines to establish a distinct voice for each publication.",
+    "For Boxing News, I set heavy black type against red and cropped the fight photograph tightly. For Future Tech, I used a forward slant and placed the luminous brain illustration against a dark grid."
+  ],
   media:[
    ['boxing','A black-and-white fight photograph cuts across the red Boxing News masthead.'],
    ['future','A glowing blue brain under the yellow and white Future Tech masthead.']
@@ -187,7 +222,12 @@ const projects = [
  },
  {
   id:'zostel',name:'Find Yourself',type:'Design',format:'Travel campaign concept',
-  note:'Each Zostel headline begins like a solo travel story. The photograph tells the other half of the joke. In every frame the solo traveller has somehow acquired a group of friends.',
+  brief:[
+    "Zostel is a travel and hostel brand. This campaign addresses people who want to travel solo but worry about feeling isolated.",
+    "The freedom of travelling alone appeals to the audience. The prospect of spending the entire trip alone can hold them back.",
+    "Show how easily a solo trip can turn into a shared experience.",
+    "I wrote each headline in the first person, then paired it with a group photograph that contradicts it. The gap between “I was really by myself” and a beach full of friends delivers the joke."
+  ],
   media:[['beach','A group runs by the sea in a Zostel concept ad.',true],['house','The traveller and friends outside a hostel.'],['selfie','A group gathers for a wide-angle selfie.']]
  },
  {
@@ -202,7 +242,12 @@ const projects = [
  },
  {
   id:'phishing',name:'Phishing',type:'Design',format:'Awareness poster',print:true,tone:'#ee6033',
-  note:'The bait is a bright red gift. Follow the line back from the hook and it turns into the words of a scam message.',
+  brief:[
+    "This digital safety poster addresses people of all ages who receive links, offers and account alerts online.",
+    "An attractive reward or an urgent message can draw attention away from the warning signs of a scam.",
+    "Help viewers recognise the bait in a phishing message before they click.",
+    "I placed a red gift on a hook and curved the message text into the fishing line. The red and yellow contrast draws the eye to the reward first, then the line reveals the trap."
+  ],
   media:[['hook','A gift box, fishing hook and scam message on a bright yellow poster.',true]]
  },
  {
@@ -213,7 +258,12 @@ const projects = [
    concept:'Green and pink lettering with a flower blooming inside the second O.',
    credit:'Soulflower on Kindlife',source:'https://cdn.kindlife.in/images/feature_variant/56/SF-social-logo_1200x1200_crop_center_11zon.jpg?t=1692456957'
   },
-  note:'I brought the flower from beside the name into the lettering. The L in Soul extends into a green stem that curls up inside the second O, where a pink flower blooms.',
+  brief:[
+    "Soulflower is a beauty and personal care brand for people drawn to botanical ingredients. My brief was to give the identity a fresher, more delicate character.",
+    "The original gold lettering and separate multicolour emblem gave the flower more personality than the name. I wanted the typography itself to feel botanical.",
+    "Bring the floral motif into the wordmark while keeping the name easy to read.",
+    "I extended the L into a fine stem that curls inside the second O and ends in a pink bloom. Slender serif letterforms and a fresh green palette give the mark a lighter touch."
+  ],
   media:[
    ['soulflower','The green and pink Soulflower wordmark with a flower inside the second O.',true],
    ['soul-idea','Notes on the flowing letterforms and the two colours in the wordmark.',true]
@@ -455,7 +505,11 @@ function show(id,play=false){
   p.type+' / '+p.format;
  article.innerHTML='<h2 id="case-title">'+p.name+'</h2>';
  const paragraph=document.createElement('p');
- paragraph.textContent=p.note;
+ if(p.brief){
+  paragraph.className='design-intro';
+  paragraph.textContent=p.brief[0];
+  article.append(paragraph);
+ }else paragraph.textContent=p.note;
  if(p.duration){
   const video=document.createElement('video');
   video.setAttribute('preload','metadata');
@@ -499,7 +553,20 @@ function show(id,play=false){
    plates.append(button);
   }
 
-  article.append(paragraph,plates);
+  if(p.brief){
+   const notes=document.createElement('div');
+   notes.className='design-notes';
+   ['Challenge','Objective','Design approach'].forEach((label,i)=>{
+    const section=document.createElement('section');
+    const heading=document.createElement('h3');
+    heading.textContent=label;
+    const copy=document.createElement('p');
+    copy.textContent=p.brief[i+1];
+    section.append(heading,copy);
+    notes.append(section);
+   });
+   article.append(notes,plates);
+  }else article.append(paragraph,plates);
   if(p.rebrand){
    const credit=document.createElement('small');
    credit.className='identity-credit';

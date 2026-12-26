@@ -344,6 +344,12 @@ header{background:var(--yellow)}
 }
 
 /* Logo proofs. Give each mark its own stock and equal space in the spread. */
+.design-notes{display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:clamp(18px,3vw,44px);margin:24px 0 32px}
+.design-notes section{border-top:2px solid #dc5817;padding-top:12px}
+#case .design-notes h3{font:700 1.25rem/1.25 Tall,sans-serif;text-transform:uppercase;color:#913312;margin:0 0 7px}
+#case .design-notes p{margin:0;font-size:1rem;line-height:1.52}
+#case .design-intro{max-width:74ch}
+@media(max-width:780px){.design-notes{grid-template-columns:1fr;gap:16px}.design-notes section{padding-top:9px}}
 .identity-pair{
  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
  gap:clamp(12px,1.65vw,22px);margin-top:clamp(22px,2.8vw,34px)
