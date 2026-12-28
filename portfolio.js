@@ -580,6 +580,7 @@ function show(id,play=false){
   }
  }
  if(!viewer.open)viewer.showModal();
+ window.rikkTrack?.('project_view', {project_id:p.id,project_type:p.type,project_name:p.name});
  viewer.scrollTop=0;
  el('#close').focus({preventScroll:true});
  if(play&&p.duration) article.querySelector('video').play().catch(()=>{});

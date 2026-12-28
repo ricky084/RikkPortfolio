@@ -366,6 +366,7 @@ const scrapbook = (()=>{
   returnURL=url.href;
   toggleProof(false);
   book.showModal();
+ window.rikkTrack?.('project_view', {project_id:p?.id || 'photo-book',project_type:'Photography',project_name:p?.name || 'Photo book'});
   paint(n);
   el('.dismiss-book').focus({preventScroll:true});
  }
